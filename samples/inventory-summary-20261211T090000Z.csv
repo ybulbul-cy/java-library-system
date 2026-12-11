@@ -1,0 +1,21 @@
+﻿# report=inventory-summary
+# generated_at_utc=2026-12-11T09:00:00Z
+# library_today=2026-12-11
+# time_zone=Asia/Jerusalem
+# total_available=12
+# total_loaned=3
+# total_withdrawn=1
+# total_copies=16
+"book_id","title","category","archived","available","loaned","withdrawn","total"
+"7","A Field Guide to Paper Birds","Crafts","false","2","0","0","2"
+"10","Bread, Salt and Distance","Food","false","2","0","0","2"
+"4","Glass Rivers","Fiction","false","2","0","0","2"
+"2","Notes on Imaginary Harbours","Essays","false","0","1","0","1"
+"5","Practical Clockwork","Engineering","false","1","0","0","1"
+"9","Signals in the Static","Computer Science","false","1","0","0","1"
+"8","The Cartographer's Error","History","false","1","0","0","1"
+"1","The Quiet Lattice","Fiction","false","0","2","0","2"
+"12","The Seventh Lantern","Fiction","false","0","0","1","1"
+"3","حديقة الأرقام","Mathematics","false","1","0","0","1"
+"6","رحلة إلى مدينة الضوء","Children","false","1","0","0","1"
+"11","مختصر الخوارزميات","Computer Science","false","1","0","0","1"

@@ -1,0 +1,8 @@
+﻿# report=overdue
+# generated_at_utc=2026-12-11T09:00:00Z
+# library_today=2026-12-11
+# time_zone=Asia/Jerusalem
+# as_of=2026-12-11
+# rows=1
+"loan_id","inventory_code","title","member_no","member_name","borrowed_at_utc","due_date","returned_at_utc","returned_on","renewals","days_late"
+"3","EZ3C-ZNCX-SGQM","Notes on Imaginary Harbours","98YS-QCYD-2ZNA","عضو تجريبي جاد","2026-11-21T08:00:00Z","2026-12-05","","","0","6"
